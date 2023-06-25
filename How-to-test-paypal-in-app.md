@@ -1,4 +1,4 @@
-# English Test Documentation:
+# Test Documentation:
 
 ## 1. Download app by the url
 
@@ -40,7 +40,7 @@ Prompt that the payment is successful, and the number of gold coins in the accou
 
 
 
-# Documentación en español:
+# Documentación de prueba:
 
 ## 1. Descargar aplicación por la url
 
