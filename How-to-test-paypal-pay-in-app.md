@@ -1,7 +1,3 @@
-20
-
-
-
 # Documentación de prueba:
 
 ## 1. Descargar aplicación por la url
